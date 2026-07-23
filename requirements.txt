@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+langgraph
+langchain
+langchain-core
+langchain-openai
+langchain-mcp-adapters
+python-jose[cryptography]
+python-dotenv
+pydantic
